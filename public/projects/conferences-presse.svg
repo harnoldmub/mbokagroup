@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Conférence de presse Mboka</title>
+  <desc id="desc">Microphones, mur média et flashs de conférence de presse.</desc>
+  <defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#111"/><stop offset=".58" stop-color="#333"/><stop offset="1" stop-color="#ffda00"/></linearGradient></defs>
+  <rect width="900" height="560" fill="url(#bg)"/>
+  <g transform="translate(70 72)" opacity=".26" fill="#fff">
+    <rect width="132" height="64" rx="12"/><rect x="170" width="132" height="64" rx="12"/><rect x="340" width="132" height="64" rx="12"/><rect x="510" width="132" height="64" rx="12"/><rect x="680" width="132" height="64" rx="12"/>
+    <rect y="104" width="132" height="64" rx="12"/><rect x="170" y="104" width="132" height="64" rx="12"/><rect x="340" y="104" width="132" height="64" rx="12"/><rect x="510" y="104" width="132" height="64" rx="12"/><rect x="680" y="104" width="132" height="64" rx="12"/>
+  </g>
+  <rect x="150" y="310" width="600" height="46" rx="23" fill="#f7f4ec"/>
+  <g stroke="#050505" stroke-width="20" stroke-linecap="round">
+    <path d="M280 330 195 462"/><path d="M450 330v145"/><path d="M620 330l84 132"/>
+  </g>
+  <g>
+    <rect x="214" y="240" width="130" height="94" rx="47" fill="#ffda00"/><rect x="386" y="218" width="130" height="116" rx="58" fill="#fff"/><rect x="558" y="240" width="130" height="94" rx="47" fill="#111"/>
+    <circle cx="712" cy="148" r="36" fill="#fff" opacity=".72"/><circle cx="190" cy="135" r="24" fill="#ffda00" opacity=".78"/>
+  </g>
+</svg>
